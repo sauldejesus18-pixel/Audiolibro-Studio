@@ -1,0 +1,16 @@
+{
+  "name": "Audiolibro Studio — PDF to Audiobook",
+  "short_name": "Audiolibro",
+  "description": "Trasforma PDF e testi in audiolibri con voci italiane, galleria offline e lettura espressiva.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#312e81",
+  "icons": [
+    {
+      "src": "icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
